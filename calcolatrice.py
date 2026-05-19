@@ -14,7 +14,7 @@ def moltiplicazione(a, b):
 
 
 def divisione(a, b):
-    """Restituisce il quozente di due numeri. Lancia ValueError se b è zero."""
+    """Restituisce il quoziente di due numeri. Lancia ValueError se b è zero."""
     if b == 0:
         raise ValueError("Impossibile dividere per zero")
     return a / b
